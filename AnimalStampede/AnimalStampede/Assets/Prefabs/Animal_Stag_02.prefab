@@ -564,6 +564,8 @@ GameObject:
   - component: {fileID: 293583299112845082}
   - component: {fileID: 4196443956253502308}
   - component: {fileID: 726365155774847236}
+  - component: {fileID: 2466182077726726265}
+  - component: {fileID: 5833212059953227685}
   m_Layer: 0
   m_Name: Animal_Stag_02
   m_TagString: Untagged
@@ -643,6 +645,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02d01e09b032ca446886fbfa4db41835, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &2466182077726726265
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6027878304092158004}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.13, y: 0.5, z: 0.4}
+  m_Center: {x: 0, y: 0.25, z: 0.04}
+--- !u!114 &5833212059953227685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6027878304092158004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc28bf0c9d6b975469dba1ce5e681714, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
 --- !u!1 &7655104425443899624
 GameObject:
   m_ObjectHideFlags: 0
